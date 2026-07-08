@@ -127,8 +127,8 @@ finance-insights-analyst-project/
 
 | Day | Focus Area | Status |
 |---|---|---|
-| Day 1 | Data cleaning (Excel) + SQL setup & queries | 🟡 In Progress |
-| Day 2 | Python EDA + Statistical analysis (Z-score, forecasting) | ⚪ Pending |
+| Day 1 | Data cleaning (Excel) + SQL setup & queries | 🟡 Completed |
+| Day 2 | Python EDA + Statistical analysis (Z-score, forecasting) | 🟡 In Progress |
 | Day 3 | AI insight layer + Final dashboard | ⚪ Pending |
 
 ---
