@@ -1,0 +1,25 @@
+Based on your transaction history, here is an analysis of your financial behavior, along with actionable steps to improve your financial health.
+
+### Actionable Insights
+
+1. **Balance Prepared Food vs. Home Cooking**  
+   Your single largest expense category is dining out and prepared food, which vastly outstrips what you spend on actual groceries. While convenience is great, shifting even a small portion of this habit toward grocery shopping and home-cooked meals will lead to massive, effortless savings.
+
+2. **Audit and Review Medical Expenses**  
+   Your healthcare costs are your second-largest expense overall, practically equaling your housing costs. Because medical billing is notoriously prone to errors, you should review these transactions, negotiate provider rates, or consult an insurance specialist to see if you can optimize your coverage.
+
+3. **Budget for Seasonal Spending Waves**  
+   Your monthly spending is highly seasonal, peaking sharply in the late winter (especially February) and dipping to its lowest point in mid-autumn. To prevent cash flow tightness, build an annual budget that allows you to "save up" during your lower-spend months to comfortably cover your peak-spend seasons.
+
+4. **Capitalize on the Upcoming Low-Spend Forecast**  
+   The forecast for next month predicts your lowest spending level of the entire year. Take advantage of this projected dip by immediately scheduling an automatic transfer of your expected surplus cash into long-term investments or high-yield savings before you have a chance to spend it.
+
+5. **Plug the "Unknown" Cash Leak**  
+   A significant amount of money is slipping through the cracks in uncategorized ("Unknown") transactions. Setting up stricter automated rules in your banking app to tag every transaction will help you see exactly where this money is going and eliminate wasted funds.
+
+---
+
+### Warning
+
+* **Warning: Red Flags in Unusual Spending Spikes**  
+  You have nearly 100 transaction anomalies, highlighted by a single, massive six-figure spike in entertainment spending. This high volume of unusual activity is a major warning sign. It suggests either extreme impulse spending, uncoordinated booking of events, or potential billing fraud. You should immediately conduct a security audit on your accounts to verify that these transactions were actually authorized by you.
